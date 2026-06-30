@@ -1,5 +1,12 @@
 # `react-router`
 
+## v8.1.1
+
+### Patch Changes
+
+- Preserve navigation blocker state through a revalidation ([#15246](https://github.com/remix-run/react-router/pull/15246))
+- Update to use ReactFormState types instead of unknown. ([#15263](https://github.com/remix-run/react-router/pull/15263))
+
 ## v8.1.0
 
 ### Minor Changes

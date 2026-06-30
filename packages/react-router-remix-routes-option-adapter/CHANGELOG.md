@@ -1,5 +1,12 @@
 # `@react-router/remix-config-routes-adapter`
 
+## v8.1.1
+
+### Patch Changes
+
+- Updated dependencies:
+  - [`@react-router/dev@8.1.1`](https://github.com/remix-run/react-router/releases/tag/@react-router/dev@8.1.1)
+
 ## v8.1.0
 
 ### Patch Changes

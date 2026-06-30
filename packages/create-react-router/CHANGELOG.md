@@ -1,5 +1,11 @@
 # `create-react-router`
 
+## v8.1.1
+
+### Patch Changes
+
+- _No changes_
+
 ## v8.1.0
 
 ### Minor Changes

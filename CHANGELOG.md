@@ -16,6 +16,7 @@ We manage release notes in this file instead of the paginated Github Releases Pa
   <summary>Table of Contents</summary>
 
 - [React Router Releases](#react-router-releases)
+  - [v8.1.1](#v811)
   - [v8.1.0](#v810)
     - [Agent Skills Installation via `create-react-router`](#agent-skills-installation-via-create-react-router)
     - [Observability Metadata](#observability-metadata)
@@ -106,6 +107,17 @@ We manage release notes in this file instead of the paginated Github Releases Pa
   - [v7.0.0](#v700)
 
 </details>
+
+## v8.1.1
+
+Date: 2026-06-30
+
+### Patch Changes
+
+- `react-router` - Preserve navigation blocker state through a revalidation ([#15246](https://github.com/remix-run/react-router/pull/15246))
+- `react-router` - Update to use ReactFormState types instead of unknown. ([#15263](https://github.com/remix-run/react-router/pull/15263))
+
+**Full Changelog**: [`v8.1.0...v8.1.1`](https://github.com/remix-run/react-router/compare/react-router@8.1.0...react-router@8.1.1)
 
 ## v8.1.0
 
